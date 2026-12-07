@@ -1,7 +1,7 @@
 import { createInterface } from "node:readline";
 
 export const DEFAULT_MCP_URL = "https://stormproofmcp.com/mcp";
-export const PACKAGE_VERSION = "0.2.0";
+export const PACKAGE_VERSION = "0.2.1";
 
 export function normalizeMcpUrl(raw) {
   const trimmed = (raw ?? "").trim();
