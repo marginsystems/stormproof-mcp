@@ -1,0 +1,6 @@
+{
+  "name": "stormproof",
+  "version": "0.2.0",
+  "description": "Stormproof MCP server: search human-reviewed open-source MCP servers, read their checks and tools, and submit your own MCP server for review on stormproofmcp.com.",
+  "mcpServers": { "stormproof": { "httpUrl": "https://stormproofmcp.com/mcp" } }
+}

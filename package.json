@@ -1,0 +1,17 @@
+{
+  "name": "stormproof-mcp",
+  "version": "0.2.0",
+  "mcpName": "io.github.marginsystems/stormproof",
+  "description": "Stormproof MCP server: search human-reviewed open-source MCP servers, read their checks and tools, and submit your own MCP server for review on stormproofmcp.com.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Margin Systems",
+  "homepage": "https://stormproofmcp.com/mcp-endpoint",
+  "repository": { "type": "git", "url": "git+https://github.com/marginsystems/stormproof-mcp.git" },
+  "bugs": { "url": "https://github.com/marginsystems/stormproof-mcp/issues" },
+  "bin": { "stormproof-mcp": "./bin/stormproof-mcp.mjs" },
+  "files": ["bin", "src", "README.md", "LICENSE", "server.json"],
+  "engines": { "node": ">=20" },
+  "keywords": ["mcp", "model-context-protocol", "mcp-server", "mcp-directory", "mcp-registry", "stormproof", "submit-mcp-server", "open-source", "ai-agent"],
+  "scripts": { "test": "node --test test/bridge.test.mjs" }
+}
