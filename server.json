@@ -4,14 +4,14 @@
   "title": "Stormproof",
   "description": "Search human-reviewed open-source MCP servers, read their checks, and submit your own MCP server.",
   "websiteUrl": "https://stormproofmcp.com/mcp-endpoint",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "repository": { "url": "https://github.com/marginsystems/stormproof-mcp", "source": "github" },
   "remotes": [{ "type": "streamable-http", "url": "https://stormproofmcp.com/mcp" }],
   "packages": [
     {
       "registryType": "npm",
       "identifier": "stormproof-mcp",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "transport": { "type": "stdio" },
       "environmentVariables": [
         { "name": "STORMPROOF_URL", "description": "Optional custom Stormproof MCP endpoint URL (defaults to https://stormproofmcp.com/mcp)", "isRequired": false, "isSecret": false }
