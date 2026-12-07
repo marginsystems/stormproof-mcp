@@ -1,0 +1,30 @@
+name: Publish to MCP Registry
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install mcp-publisher
+        run: curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - name: List only what exists on npm
+        run: |
+          version=$(node -p "require('./package.json').version")
+          if ! npm view "stormproof-mcp@${version}" version >/dev/null 2>&1; then
+            node -e "const fs=require('fs');const s=JSON.parse(fs.readFileSync('server.json','utf8'));delete s.packages;fs.writeFileSync('server.json',JSON.stringify(s,null,2))"
+            echo "stormproof-mcp@${version} is not on npm yet: publishing the hosted endpoint only."
+          fi
+      - run: ./mcp-publisher login github-oidc
+      - run: ./mcp-publisher publish
