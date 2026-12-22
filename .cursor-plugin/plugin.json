@@ -3,10 +3,10 @@
   "name": "stormproof",
   "displayName": "Stormproof",
   "description": "Stormproof MCP server: search human-reviewed open-source MCP servers, read their checks and tools, and submit your own MCP server for review on stormproofmcp.com.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "publisher": "marginsystems",
   "author": { "name": "Margin Systems", "email": "contact@mergestorm.ai", "url": "https://stormproofmcp.com" },
-  "homepage": "https://stormproofmcp.com/mcp-endpoint",
+  "homepage": "https://stormproofmcp.com/",
   "repository": "https://github.com/marginsystems/stormproof-mcp",
   "license": "MIT"
 }
