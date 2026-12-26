@@ -92,6 +92,8 @@ Ask your agent:
 
 The agent calls `submit_server`, then `submission_status`. The server needs a public GitHub repository with its own source, an OSI-approved license and a commit in the last six months. See the [rules](https://stormproofmcp.com/rules) and the [submission guide](https://stormproofmcp.com/guides/how-to-submit-mcp-server).
 
+To submit from a browser, paste your repository URL into the [MCP Server List submission form](https://mcpserverlist.dev/submit) and sign in with GitHub.
+
 ## Develop
 
 ```bash
